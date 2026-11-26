@@ -1,40 +1,21 @@
-# Oficina: Enriquecendo seu portfólio com IA
+# Luan Câmara — Portfólio
 
-Bem-vindo(a)! Ao final desta oficina você terá um portfólio pessoal
-profissional publicado no seu próprio GitHub.
+Portfólio pessoal de **Luan Câmara**, estudante de Engenharia de Software e profissional com formação em Eletromecânica.
 
-## Antes de começar — Setup (siga NESTA ordem)
+## Foco
+- Desenvolvimento web
+- Programação e lógica
+- Git e GitHub
+- Banco de dados e APIs
+- Automação
+- Indústria 4.0
+- Engenharia de Software
 
-### 1. Instale o VS Code
-Baixe em https://code.visualstudio.com e instale.
+## Tecnologias
+HTML · CSS · JavaScript · Python · Git · GitHub · SQL
 
-### 2. Instale a extensão Live Server
-No VS Code: ícone de extensões (lado esquerdo) → busque "Live Server"
-(autor: Ritwick Dey) → Install.
+## Sobre
+Meu primeiro contato com programação aconteceu através da automação durante o curso de Eletromecânica. Atualmente estou entrando no 3º semestre de Engenharia de Software e desenvolvendo projetos próprios e acadêmicos para transformar conhecimento em prática.
 
-### 3. Instale o Git
-Baixe em https://git-scm.com/downloads e instale.
-(Instale o VS Code ANTES do Git para evitar erros de configuração.)
-
-### 4. Crie seu portfólio a partir deste template
-1. No topo deste repositório, clique em **"Use this template"** →
-   **"Create a new repository"**.
-2. Dê o nome `meu-portfolio` e crie.
-3. Copie a URL do SEU novo repositório.
-
-### 5. Clone o seu repositório
-Abra o terminal e rode (troque SEU-USUARIO):
-```bash
-git clone https://github.com/SEU-USUARIO/meu-portfolio.git
-cd meu-portfolio
-```
-
-### 6. Abra no VS Code e inicie o Live Server
-1. Abra a pasta no VS Code.
-2. Clique com o botão direito em `index.html` → **"Open with Live Server"**.
-3. Seu portfólio abre no navegador. Pronto para personalizar!
-
-## Estrutura do projeto
-- `index.html` — o conteúdo do seu portfólio
-- `style.css` — as cores e o layout
-- `assets/` — suas imagens
+## Executar localmente
+Abra o arquivo `index.html` em um navegador ou utilize uma extensão como Live Server no VS Code.
