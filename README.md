@@ -2,7 +2,7 @@
 
 Portfólio pessoal de **Luan da Silva Camara**, estudante de Engenharia de Software na Universidade La Salle e profissional com formação em Eletromecânica.
 
-🌐 **Portfólio:** https://github.com/Luan9384/testederepositorio
+🧪 **Ambiente de testes:** este repositório é utilizado para testar novas versões do portfólio antes de publicá-las no repositório oficial.
 
 ## 👨‍💻 Sobre
 
@@ -25,6 +25,12 @@ Minha trajetória combina experiência industrial e logística com estudos em pr
 - Automação e fundamentos de Indústria 4.0
 
 ## 📂 Projetos
+
+### 🤝 Transformar RS — Projeto Extensionista
+Documentação do projeto extensionista para planejamento de um Laboratório de Inclusão Digital na ONG Transformar RS. Os materiais foram padronizados para apresentação em portfólio e anonimizados para remover os nomes dos demais integrantes.
+
+**Documentos:** Plano de Qualidade, Plano de Recursos Humanos, Plano de Projeto Consolidado, Aquisições e Recebimento, Comunicação e Partes Interessadas e Plano do Laboratório.
+
 
 ### 🌐 Portfólio pessoal
 Site responsivo para apresentar minha trajetória, competências, experiências e projetos.
